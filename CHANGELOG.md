@@ -1,5 +1,14 @@
 # Changelog
 
+## [6.9.1](https://github.com/Avunu/nixos-cluster-orchestration/compare/v6.9.0...v6.9.1) (2026-12-31)
+
+
+### Bug Fixes
+
+* **deps:** bump nixos-common ([#167](https://github.com/Avunu/nixos-cluster-orchestration/issues/167)) ([63e5a6a](https://github.com/Avunu/nixos-cluster-orchestration/commit/63e5a6ac74cc361816a69cab821ee043f465753f))
+* **deps:** bump samba-nix ([#174](https://github.com/Avunu/nixos-cluster-orchestration/issues/174)) ([c32ab86](https://github.com/Avunu/nixos-cluster-orchestration/commit/c32ab864cfa83a3b54f41d66721adf9a8326908f))
+* **deps:** wordpress-nix 3.5.0 ([#171](https://github.com/Avunu/nixos-cluster-orchestration/issues/171)) ([51ecea8](https://github.com/Avunu/nixos-cluster-orchestration/commit/51ecea8c2679d7d9249270ccb61aa22d79c32b6e))
+
 ## [6.9.0](https://github.com/Avunu/nixos-cluster-orchestration/compare/v6.8.0...v6.9.0) (2026-12-30)
 
 
